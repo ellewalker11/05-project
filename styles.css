@@ -1,3 +1,8 @@
+
+* {
+    box-sizing: border-box;
+}
+
 body {
       font-family: "Butterfly kids", sans-serif;
       margin: 0;
@@ -5,16 +10,17 @@ body {
 }
 
 header {
-      background-color: #c4d3aa;
+      background-color: #e4eed4;
       padding: 1rem 10px;
 }
 
 header span {
-      color: #937fc2;
+      color: rgb(191, 209, 159);
       font-size: 2.6rem;
       font-weight: 800;
 
 }
+
 
 nav {
       color: #F2B705;
@@ -37,23 +43,24 @@ nav a {
       padding: .83rem 1rem;
       display: block;
       text-decoration: none;
-      color: #937fc2;
+      color: rgb(154, 199, 159);
       font-weight: 700;
       font-size: 1.1rem;
 
 }
 
 nav li a:hover {
-      color: #937fc2;
+      color: rgb(154, 199, 76);
 }
 
 nav li.active a {
-      background-color: #c4d3aa;
-      color: #937fc2;
+      background-color: rgb(191, 209, 159);
+      color: #b6a6da;
 }
 
 .home-nav li a {
-      background-color: #c4d3aa;
+      background-color: rgb(191, 209, 159)
+;
       color: #937fc2;
 }
 
@@ -63,7 +70,7 @@ main {
 }
 
 main h1 {
-      color: #c4d3aa;
+      color: #58418f;
 }
 
 main h2 {
